@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Body</title>
+    <style>
+        .container1{
+    padding-top:8px;
+    padding-right:16px;
+    padding-bottom:8px;
+    padding-left:16px;
+    margin-left:auto;
+    margin-right:auto;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f6f6f6;
+    border:1px solid #cecece;
+    border-radius: 4px;
+    position: relative;
+    width:80vw;
+}
+.boxc{
+    padding-top: 8px;
+    padding-bottom: 16px;
+    padding-left: 16px;
+    padding-right: 8px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size:large;        
+}   
+
+ .center{
+    display:flex;
+
+ }   
+
+
+.right{
+    display: flex;
+   position:absolute;
+   right:16px;
+}  
+.logo{
+    position: absolute;
+    left:16px;
+}
+        .container {
+            margin-top: 40px;
+            margin-left: auto;
+            margin-bottom: auto;
+            margin-right: auto;
+            width: 60vw;
+            height: 100vh;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            grid-template-rows: 150px 150px 150px 150px;
+            gap: 30px;
+        }
+
+        button {
+            display: block;
+            margin-top: 50px;
+            margin-left: auto;
+            margin-right: auto;
+            background-color: rgb(40, 240, 40);
+            border-radius: 5px;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+            color: white;
+            font-weight: bold;
+        }
+
+
+        .box {
+            border-radius: 5px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            border: 2px solid rgb(181, 178, 178);
+            background-color: rgb(239, 234, 234);
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            font-size: large;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+            <nav>
+                <div class="container1">
+                    <div class="logo">
+                        <img src="https://www.ultraedit.com/wp-content/uploads/2023/01/UE-logo.svg" alt="logo">
+                    </div>
+                    <div class="center">
+                    <div class="boxc">Products</div>
+                    <div class="boxc">Buy</div>
+                    <div class="boxc">Renew</div>
+                    <div class="boxc">Support</div>
+                    <div class="boxc">Learn</div>
+                    <div class="boxc">Company</div>
+                    </div>
+                    <div class="right">
+                    <div class="boxc">Download</div>
+                    <div class="boxc">English</div>
+                    </div> 
+                </div>
+    
+            </nav>
+        </header>
+    <div class="container">
+        <div class="box">English
+            <button onclick="window.location.href='ue_allinone.exe'">
+                Download</button>
+        </div>
+        <div class="box">German
+            <button onclick="window.location.href='ue_allinone.exe'">
+                Download</button>
+        </div>
+        <div class="box">Italian
+            <button onclick="window.location.href='ue_allinone.exe'">
+                Download</button>
+        </div>
+        <div class="box">Spanish
+            <button onclick="window.location.href='ue_allinone.exe'">
+                Download</button>
+        </div>
+        <div class="box">French
+            <button onclick="window.location.href='ue_allinone.exe'">
+                Download</button>
+        </div>
+        <div class="box">Brazilian Portuguese
+            <button onclick="window.location.href='ue_allinone.exe'">
+                Download</button>
+        </div>
+        <div class="box">Japanese
+            <button onclick="window.location.href='ue_allinone.exe'">
+                Download</button>
+        </div>
+        <div class="box">Korean
+            <button onclick="window.location.href='ue_allinone.exe'">
+                Download</button>
+        </div>
+        <div class="box">Chinese
+            <button onclick="window.location.href='ue_allinone.exe'">
+                Download</button>
+        </div>
+        <div class="box">Traditional Chinese
+            <button onclick="window.location.href='ue_allinone.exe'">
+                Download</button>
+        </div>
+    </div>
+</body>
